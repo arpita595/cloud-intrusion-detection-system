@@ -48,3 +48,18 @@ Then visit `http://127.0.0.1:5000`.
 ## Scope and limitations
 
 This prototype uses a static JSON dataset. It does not connect to AWS, ingest live CloudTrail events, persist alert history, or authenticate dashboard users. The MITRE ATT&CK labels and response recommendations are educational references and should be checked against the exact deployment context. This is a reconstructed implementation, not recovered original source code. Do not describe sample data as live cloud telemetry.
+
+
+## Development Roadmap
+
+The project is currently a rule-based prototype using static CloudTrail-style sample logs. The following improvements are planned:
+
+- [ ] Improve detection accuracy and event validation.
+- [ ] Introduce event correlation across multiple suspicious activities.
+- [ ] Add threat intelligence enrichment for source IP addresses.
+- [ ] Explore anomaly detection using machine learning.
+- [ ] Integrate AWS CloudTrail for real event ingestion.
+- [ ] Add persistent storage for security alerts.
+
+These improvements will be implemented and evaluated incrementally.
+
